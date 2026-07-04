@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="final.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Place - Home</title>
+</head>
+<body>
+    <header>
+        <h1>The #1 Market Place</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            
+            
+        </ul>
+    </nav>
+
+    <main> 
+        <p>Welcome to The market place where you can find everything.</p>
+        
+        <section>
+            <h2>Featured Products</h2>
+            <p>Check out our latest products!</p>
+            
+            <div class="products-grid">
+                
+                <article class="product-card">
+                    <h3>Used Textbook</h3>
+                    <p>Price: $20</p>
+                    <button type="button" onclick="usedTextbooks()">View Details</button>
+                    <div id="output"></div>
+                </article>
+
+                <article class="product-card">
+                    <h3>Mountain Bike</h3>
+                    <p>Price: $300</p>
+                    <button type="button" onclick="mountainBike()">View Details</button>
+                    <div id="output2"></div>
+                </article>
+                
+                <article class="product-card">
+                    <h3>Gaming Laptop</h3>
+                    <p>Price: $1200</p>
+                    <button type="button" onclick="gamingLaptop()">View Details</button>
+                    <div id="output3"></div>,
+                </article>
+
+            </div>
+
+            <div class="view-all-container">
+                <a href="products.html">View All Products</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The #1 Market Place. All rights reserved.</p>
+        <button onclick="showMessage()">Contact Us!</button>
+    </footer>
+    <script src="final.js"></script>
+</body>
+</html>

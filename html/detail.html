@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="final.css">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Market Place</title>
+</head>
+<body>
+
+    <header>
+        <h1>The #1 Market Place</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            
+        </ul>
+    </nav>
+
+<main>
+        
+<section class="product-view">
+    <h2 id="product-name">Mountain Bike</h2>
+    <img id="product-image" src="bike.jpg" alt="A grey mountain bike" class="product-image product-view">
+    <p id="product-price" class="price"><strong>Price:</strong> $300</p>
+    
+    <div class="booking-container">
+        <label for="quantity-select"><strong>Choose quantity:</strong></label>
+        <select id="quantity-select">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+        <br><br>
+        
+        
+        <button type="button" onclick="checkStock()">Buy Now</button>
+    </div>
+    <br>
+
+    <p id="product-category" class="category"><strong>Category:</strong> Sports & Outdoors</p>
+    <p id="product-description" class="description">
+        Great condition mountain bike. 21-speed, lightweight frame, and the tires have plenty of tread left. Perfect for getting around campus!
+    </p>
+</section>
+
+        <section class="inquiry-section">
+            <h3>Contact the Seller</h3>
+            <p>Interested in this item? Send the seller a message below.</p>
+            
+            <form action="#" method="POST" id="inquiry-form">
+                <div class="form-group">
+                    <label for="user-name">Your Name:</label>
+                    <input type="text" id="user-name" name="userName" required placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="user-email">Your Email:</label>
+                    <input type="email" id="user-email" name="userEmail" required placeholder="johndoe@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="user-message">Your Message:</label>
+                    <textarea id="user-message" name="userMessage" rows="5" required placeholder="Hi, is this item still available?"></textarea>
+                </div>
+
+                    <button type="submit">Send Inquiry</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The #1 Market Place. All rights reserved.</p>
+    </footer>
+    <script src="final.js"></script>
+
+</body>
+</html>

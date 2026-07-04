@@ -1,0 +1,253 @@
+
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* ==========================================================================
+   2. HEADER & NAVIGATION (Consistent across all pages)
+   ========================================================================== */
+header {
+    background-color: #1a365d; /* Deep Navy Blue */
+    color: #fff;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+button:hover {
+    background-color: red;
+}
+
+nav {
+    background-color: #2b6cb0; /* Lighter Blue */
+}
+
+input[type="email"], input[type="password"] {
+    width: 50%;
+    padding: 10px;
+    margin: 3px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    
+}
+.registration-section {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 200px;
+}
+
+/* This targets both your email and password input bars */
+#reg-email, #reg-password {
+    width: 100%;       /* Allows it to be responsive */
+    max-width: 300px;  /* Forces the bars to stop stretching past 300px */
+    display: block;    /* Puts each input box on its own line */
+    padding: 8px;      /* Makes the inside of the boxes look cleaner */
+    margin-top: 5px;   /* Adds a tiny space below the text labels */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column; /* Mobile first: stacked menu */
+    text-align: center;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: #1a365d;
+}
+
+/* ==========================================================================
+   3. HOME PAGE: PRODUCT GRID & CARDS
+   ========================================================================== */
+section {
+    margin-top: 30px;
+}
+
+h2, h3 {
+    color: #2d3748;
+    margin-bottom: 15px;
+}
+
+/* Mobile first: Items stack vertically */
+.products-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.product-card h3 {
+    margin-bottom: 8px;
+}
+
+.product-image{
+    max-width: 60%;
+    height: auto;
+    border-radius: 8px;
+}
+.product-card p {
+    color: #4a5568;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.product-card a, .btn-primary, button {
+    display: inline-block;
+    background-color: #3182ce;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.product-card a:hover, .product-card button:hover {
+    background-color: red;
+}
+
+.view-all-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* ==========================================================================
+   4. DETAIL PAGE & FORMS STYLING
+   ========================================================================== */
+.product-view {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.price {
+    font-size: 1.25rem;
+    color: #2f855a; /* Green for price */
+    margin: 10px 0;
+}
+
+.category {
+    font-style: italic;
+    color: #718096;
+    margin-bottom: 15px;
+}
+
+/* Form layouts */
+.inquiry-section {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #3182ce;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+}
+
+.form-group a:hover, .form-group button:hover {
+    background-color: red;
+}
+
+/* ==========================================================================
+   5. FOOTER
+   ========================================================================== */
+footer {
+    background-color: #1a365d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* ==========================================================================
+   6. RESPONSIVE DESIGN (Media Queries for Tablets/Desktops)
+   ========================================================================== */
+@media (min-width: 768px) {
+    /* Turn the navigation bar into a horizontal row on bigger screens */
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    /* Turn the stacked cards into a side-by-side grid layout */
+    .products-grid {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .product-card {
+        flex: 1;
+        min-width: 250px; /* Forces elements to sit nicely side by side */
+    }
+
+}
+
+.active { background:#2563eb; color:#fff; }
