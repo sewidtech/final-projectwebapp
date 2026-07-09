@@ -27,8 +27,7 @@ main {
    2. HEADER & NAVIGATION (Consistent across all pages)
    ========================================================================== */
 header {
-    background-color: #1a365d; /* Deep Navy Blue */
-    color: #fff;
+    background-color: #1a365d; 
     text-align: center;
     padding: 25px 20px;
 }
@@ -42,7 +41,7 @@ button:hover {
 }
 
 nav {
-    background-color: #2b6cb0; /* Lighter Blue */
+    background-color: #2b6cb0; 
 }
 
 input[type="email"], input[type="password"] {
@@ -60,13 +59,13 @@ input[type="email"], input[type="password"] {
     max-width: 200px;
 }
 
-/* This targets both your email and password input bars */
+
 #reg-email, #reg-password {
-    width: 100%;       /* Allows it to be responsive */
-    max-width: 300px;  /* Forces the bars to stop stretching past 300px */
-    display: block;    /* Puts each input box on its own line */
-    padding: 8px;      /* Makes the inside of the boxes look cleaner */
-    margin-top: 5px;   /* Adds a tiny space below the text labels */
+    width: 100%;       
+    max-width: 300px;  
+    display: block;    
+    padding: 8px;     
+    margin-top: 5px;   
 }
 
 nav ul {
