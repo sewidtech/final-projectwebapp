@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: marketplace-config
+  namespace: marketplace
+data:
+  JWT_SECRET: dev-secret-change-me
+  IMAGE_STORAGE_MODE: gcs
+  GCS_BUCKET_URL: https://storage.googleapis.com
+  GCS_BUCKET_NAME: mktpl-images
+  INQUIRY_SERVERLESS_URL: https://REPLACE_CLOUD_RUN_URL

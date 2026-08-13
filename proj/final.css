@@ -27,7 +27,7 @@ main {
    2. HEADER & NAVIGATION (Consistent across all pages)
    ========================================================================== */
 header {
-    background-color: #1a365d; 
+    background-color: #7490b7; 
     text-align: center;
     padding: 25px 20px;
 }
@@ -251,4 +251,63 @@ footer {
 
 .active { background:#2563eb; color:#fff; }
 
+/* Marketplace interactions added without changing the existing visual theme. */
+.intro, .welcome-member {
+    text-align: center;
+    margin: 1rem 0;
+}
 
+.role-switcher {
+    max-width: 420px;
+    margin: 1rem auto;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.role-switcher label, .role-switcher select { display: block; width: 100%; }
+.role-switcher select { margin: .5rem 0; padding: .5rem; }
+.role-switcher p { font-size: .85rem; color: #4a5568; }
+
+.filters {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.filters input, .filters select, .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.product-category-label {
+    color: #718096;
+    font-size: .9rem;
+}
+
+.form-status {
+    min-height: 1.5rem;
+    margin-top: .75rem;
+}
+
+.form-status.error { color: #b91c1c; }
+.form-status.success { color: #166534; }
+
+.secondary-button, .danger-button, .text-button {
+    margin: .75rem .5rem 0 0;
+}
+
+.secondary-button { background-color: #4a5568; }
+.danger-button { background-color: #b91c1c; }
+.text-button { padding: .35rem .65rem; }
+
+.booking-container button { margin-left: .75rem; }
+
+@media (min-width: 768px) {
+    .filters { grid-template-columns: 2fr 1fr; }
+}

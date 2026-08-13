@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Gaming laptop illustration</title>
+  <rect width="640" height="420" fill="#eef3f8"/>
+  <rect x="155" y="75" width="330" height="225" rx="14" fill="#243447"/>
+  <rect x="175" y="95" width="290" height="185" rx="6" fill="#5a8cc4"/>
+  <path d="M115 325h410l-38-25H153z" fill="#52677d"/>
+  <rect x="267" y="320" width="106" height="8" rx="4" fill="#a9bad0"/>
+  <circle cx="320" cy="186" r="45" fill="#f4c95d" opacity=".9"/>
+</svg>

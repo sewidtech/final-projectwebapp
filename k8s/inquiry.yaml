@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inquiry-service
+  namespace: marketplace
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: inquiry-service
+  template:
+    metadata:
+      labels:
+        app: inquiry-service
+    spec:
+      containers:
+        - name: inquiry-service
+          image: inquiry-service:latest
+          ports:
+            - containerPort: 4003
+          env:
+            - name: PORT
+              value: "4003"
+            - name: INQUIRY_SERVERLESS_URL
+              valueFrom:
+                configMapKeyRef:
+                  name: marketplace-config
+                  key: INQUIRY_SERVERLESS_URL
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: inquiry-service
+  namespace: marketplace
+spec:
+  selector:
+    app: inquiry-service
+  ports:
+    - name: http
+      port: 4003
+      targetPort: 4003
+  type: ClusterIP
+

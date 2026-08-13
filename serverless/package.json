@@ -1,0 +1,6 @@
+{
+  "name": "marketplace-serverless-functions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud Run serverless service for Marketplace inquiry handling"
+}

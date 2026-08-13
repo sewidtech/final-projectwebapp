@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">New marketplace listing placeholder</title>
+  <rect width="640" height="420" fill="#eef3f8"/>
+  <rect x="190" y="85" width="260" height="250" rx="18" fill="#7490b7"/>
+  <path d="M250 195h140M320 125v140" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+  <text x="320" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#365f91">New listing</text>
+</svg>

@@ -1,27 +1,12 @@
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>The #1 Market Place</title>
-        <link rel="stylesheet" href="admin.css">
-    </head>
-    <body>
-        <header>
-            <h1>Admin Panel</h1>
-        </header>
-        <main>
-            <h2>Welcome, Admin</h2>
-            <p>Here you can manage the marketplace, view user activity, and perform administrative tasks.</p>
-
-
-            <section>
-                <div class="user-activity">
-                <p>Recent Logins: 50</p>
-                <p>New Registrations: 10</p>
-                <p>Active Users: <span id="active-user-count">200</span></p>
-                </div>
-            </section>
-        </main>
-        <script src="final.js"></script>
-    </body>
-</html>
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Panel - Market Place</title><link rel="stylesheet" href="final.css"><link rel="stylesheet" href="admin.css"></head>
+<body data-requires-admin>
+    <header><h1>Admin Panel</h1></header>
+    <nav aria-label="Main navigation"><ul><li><a href="home.html">Home</a></li><li><a href="products.html">Products</a></li><li><a class="active" href="admin.html">Moderation</a></li></ul></nav>
+    <main>
+        <section><h2>Welcome, Moderator</h2><p>Review marketplace activity and reported listings.</p><div class="user-activity"><p>Recent Logins: 50</p><p>New Registrations: 10</p><p>Active Users: <span id="active-user-count">Local demo</span></p></div></section>
+        <section aria-labelledby="reports-title"><h2 id="reports-title">Reported listings</h2><div id="reported-listings" class="products-grid"></div></section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="final.js"></script>
+</body></html>

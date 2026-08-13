@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Used textbook illustration</title>
+  <rect width="640" height="420" fill="#eef3f8"/>
+  <rect x="180" y="65" width="280" height="290" rx="12" fill="#365f91"/>
+  <rect x="202" y="65" width="20" height="290" fill="#254567"/>
+  <rect x="245" y="135" width="150" height="14" rx="7" fill="#dce9f7"/>
+  <rect x="245" y="170" width="110" height="12" rx="6" fill="#bcd5ed"/>
+  <rect x="245" y="275" width="145" height="28" rx="14" fill="#f4c95d"/>
+</svg>

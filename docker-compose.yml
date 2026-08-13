@@ -1,0 +1,78 @@
+services:
+  marketplace-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: marketplace-frontend
+    ports:
+      - "80:80"
+    environment:
+      - TZ=UTC
+    volumes:
+      - ./proj:/usr/share/nginx/html:ro
+    depends_on:
+      - api-gateway
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost/home.html"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+  api-gateway:
+    build:
+      context: ./services/api-gateway
+      dockerfile: Dockerfile
+    container_name: api-gateway
+    ports:
+      - "4000:4000"
+    environment:
+      - TZ=UTC
+      - AUTH_URL=http://auth-service:4001
+      - PRODUCT_URL=http://product-catalog-service:4002
+      - INQUIRY_URL=http://inquiry-service:4003
+      - ADMIN_URL=http://admin-service:4004
+    depends_on:
+      - auth-service
+      - product-catalog-service
+      - inquiry-service
+      - admin-service
+
+  auth-service:
+    build:
+      context: ./services/auth-service
+      dockerfile: Dockerfile
+    container_name: auth-service
+    environment:
+      - TZ=UTC
+      - PORT=4001
+
+  product-catalog-service:
+    build:
+      context: ./services/product-catalog-service
+      dockerfile: Dockerfile
+    container_name: product-catalog-service
+    environment:
+      - TZ=UTC
+      - PORT=4002
+      - IMAGE_STORAGE_MODE=mock
+
+  inquiry-service:
+    build:
+      context: ./services/inquiry-service
+      dockerfile: Dockerfile
+    container_name: inquiry-service
+    environment:
+      - TZ=UTC
+      - PORT=4003
+      - INQUIRY_SERVERLESS_URL=
+
+  admin-service:
+    build:
+      context: ./services/admin-service
+      dockerfile: Dockerfile
+    container_name: admin-service
+    environment:
+      - TZ=UTC
+      - PORT=4004

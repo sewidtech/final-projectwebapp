@@ -1,0 +1,53 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: product-catalog-service
+  namespace: marketplace
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: product-catalog-service
+  template:
+    metadata:
+      labels:
+        app: product-catalog-service
+    spec:
+      containers:
+        - name: product-catalog-service
+          image: product-catalog-service:latest
+          ports:
+            - containerPort: 4002
+          env:
+            - name: PORT
+              value: "4002"
+            - name: IMAGE_STORAGE_MODE
+              valueFrom:
+                configMapKeyRef:
+                  name: marketplace-config
+                  key: IMAGE_STORAGE_MODE
+            - name: GCS_BUCKET_URL
+              valueFrom:
+                configMapKeyRef:
+                  name: marketplace-config
+                  key: GCS_BUCKET_URL
+            - name: GCS_BUCKET_NAME
+              valueFrom:
+                configMapKeyRef:
+                  name: marketplace-config
+                  key: GCS_BUCKET_NAME
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: product-catalog-service
+  namespace: marketplace
+spec:
+  selector:
+    app: product-catalog-service
+  ports:
+    - name: http
+      port: 4002
+      targetPort: 4002
+  type: ClusterIP
+
